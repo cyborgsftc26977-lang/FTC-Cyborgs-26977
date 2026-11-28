@@ -170,7 +170,7 @@ public class Auto_Colmeia_Tag extends LinearOpMode {
 
     // Detecta qualquer AprilTag dentro do tempo limite
 
-    private boolean procurarTag(long tempogitMs) {
+    private boolean procurarTag(long tempoMs) {
 
         long limite = System.currentTimeMillis() + tempoMs;
 
