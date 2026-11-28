@@ -79,3 +79,17 @@ lint/generated/
 lint/outputs/
 lint/tmp/
 # lint/reports/
+
+.gradle/
+.idea/
+build/
+**/build/
+
+local.properties
+*.iml
+
+.DS_Store
+Thumbs.db
+
+*.apk
+*.aab
